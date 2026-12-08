@@ -1,0 +1,7 @@
+quantity,value
+triplets judged five times,108
+pairs of judgements of the same triplet,1080
+pairs with identical label (percent),71.8
+pairs within one level (percent),93.3
+ordinal Krippendorff alpha,0.81
+triplets whose most frequent label is unchanged under the reduced rubric (percent),79.6

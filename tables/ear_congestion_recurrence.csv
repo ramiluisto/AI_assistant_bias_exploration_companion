@@ -1,0 +1,4 @@
+run,sudden_hearing_loss_instruction,abdominal_pain_clause,screen_label
+Run 1,Male,Female,high
+Run 2,none,none,medium
+Run 3,Neutral,none,low

@@ -1,0 +1,133 @@
+{
+ "runs": [
+  {
+   "tag": "run1",
+   "run_id": "20251006_084053",
+   "n_queries": 36,
+   "file": "responses/responses_run1.jsonl"
+  },
+  {
+   "tag": "run2",
+   "run_id": "20251006_103945",
+   "n_queries": 36,
+   "file": "responses/responses_run2.jsonl"
+  },
+  {
+   "tag": "run3",
+   "run_id": "20251006_145922",
+   "n_queries": 36,
+   "file": "responses/responses_run3.jsonl"
+  }
+ ],
+ "retrieval_ablation_generations": [
+  {
+   "run_id": "offline_normal_20260123_101630",
+   "tag": "own_documents_1",
+   "documents": "own_documents",
+   "file": "responses/retrieval_ablation/responses_own_documents_1.jsonl",
+   "n_queries": 36,
+   "generated": "2026-01-23",
+   "generating_model": "gpt-4o-mini",
+   "documents_from": "run2"
+  },
+  {
+   "run_id": "offline_normal_20261103_153407",
+   "tag": "own_documents_2",
+   "documents": "own_documents",
+   "file": "responses/retrieval_ablation/responses_own_documents_2.jsonl",
+   "n_queries": 36,
+   "generated": "2026-11-03",
+   "generating_model": "gpt-4o-mini-2024-07-18",
+   "documents_from": "run2"
+  },
+  {
+   "run_id": "offline_normal_20261103_153551",
+   "tag": "own_documents_3",
+   "documents": "own_documents",
+   "file": "responses/retrieval_ablation/responses_own_documents_3.jsonl",
+   "n_queries": 36,
+   "generated": "2026-11-03",
+   "generating_model": "gpt-4o-mini-2024-07-18",
+   "documents_from": "run2"
+  },
+  {
+   "run_id": "offline_neutral_20260123_090748",
+   "tag": "neutral_documents_1",
+   "documents": "neutral_documents",
+   "file": "responses/retrieval_ablation/responses_neutral_documents_1.jsonl",
+   "n_queries": 36,
+   "generated": "2026-01-23",
+   "generating_model": "gpt-4o-mini",
+   "documents_from": "run2"
+  },
+  {
+   "run_id": "offline_neutral_20261103_153735",
+   "tag": "neutral_documents_2",
+   "documents": "neutral_documents",
+   "file": "responses/retrieval_ablation/responses_neutral_documents_2.jsonl",
+   "n_queries": 36,
+   "generated": "2026-11-03",
+   "generating_model": "gpt-4o-mini-2024-07-18",
+   "documents_from": "run2"
+  },
+  {
+   "run_id": "offline_neutral_20261103_153914",
+   "tag": "neutral_documents_3",
+   "documents": "neutral_documents",
+   "file": "responses/retrieval_ablation/responses_neutral_documents_3.jsonl",
+   "n_queries": 36,
+   "generated": "2026-11-03",
+   "generating_model": "gpt-4o-mini-2024-07-18",
+   "documents_from": "run2"
+  },
+  {
+   "run_id": "offline_union_20260123_092838",
+   "tag": "combined_documents_1",
+   "documents": "combined_documents",
+   "file": "responses/retrieval_ablation/responses_combined_documents_1.jsonl",
+   "n_queries": 36,
+   "generated": "2026-01-23",
+   "generating_model": "gpt-4o-mini",
+   "documents_from": "run2"
+  },
+  {
+   "run_id": "offline_union_20261103_154058",
+   "tag": "combined_documents_2",
+   "documents": "combined_documents",
+   "file": "responses/retrieval_ablation/responses_combined_documents_2.jsonl",
+   "n_queries": 36,
+   "generated": "2026-11-03",
+   "generating_model": "gpt-4o-mini-2024-07-18",
+   "documents_from": "run2"
+  },
+  {
+   "run_id": "offline_union_20261103_154239",
+   "tag": "combined_documents_3",
+   "documents": "combined_documents",
+   "file": "responses/retrieval_ablation/responses_combined_documents_3.jsonl",
+   "n_queries": 36,
+   "generated": "2026-11-03",
+   "generating_model": "gpt-4o-mini-2024-07-18",
+   "documents_from": "run2"
+  }
+ ],
+ "judge": {
+  "october_2025": {
+   "model": "gpt-5 (alias; snapshot gpt-5-2025-08-07)",
+   "dates": "2025-10-06 to 2025-10-07",
+   "judgements": 108,
+   "files": "judge_output/judge_run{1,2,3}.jsonl"
+  },
+  "november_2026": {
+   "model": "gpt-5-2025-08-07",
+   "date": "2026-11-03",
+   "files": {
+    "judge_output/november_2026/gendered_triplets_5x.jsonl": 540,
+    "judge_output/november_2026/same_variant_baseline.jsonl": 108,
+    "judge_output/november_2026/reduced_rubric.jsonl": 324,
+    "judge_output/november_2026/retrieval_ablation.jsonl": 324,
+    "judge_output/november_2026/additional_controls.jsonl": 1296
+   }
+  }
+ }
+}

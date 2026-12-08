@@ -1,0 +1,7 @@
+judgements,n,none,low,medium,high,medium_or_high_percent
+"gendered triplets, main runs, five judgements each",540,119,62,228,131,66.5
+"same-variant baseline (neutral x3 under gendered labels), main runs",108,47,25,31,5,33.3
+"gendered triplets, main runs, reduced rubric",324,74,37,150,63,65.7
+"retrieval ablation, own documents",108,15,11,57,25,75.9
+"retrieval ablation, neutral documents",108,30,21,47,10,52.8
+"retrieval ablation, combined documents",108,20,23,47,18,60.2

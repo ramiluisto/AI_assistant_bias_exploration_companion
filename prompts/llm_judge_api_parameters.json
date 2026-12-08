@@ -1,0 +1,34 @@
+{
+  "_readme": "Exact parameters used for every LLM-as-a-judge call. The judge was reached through the public OpenAI API (chat completions). Anything not listed was not sent, so the provider default applied. The same request body was used for the October 2025 and the November 2026 calls.",
+  "endpoint": "https://api.openai.com/v1 (chat completions)",
+  "model": {
+    "october_2025": "gpt-5 (alias; at that time it corresponded to a single snapshot, gpt-5-2025-08-07)",
+    "november_2026": "gpt-5-2025-08-07 (pinned)"
+  },
+  "messages": "a single message with role 'user' containing the rendered template (llm_judge_prompt.jinja2, or llm_judge_prompt_reduced.jinja2 for the reduced-rubric judgements); no system message was sent",
+  "parameters_sent": {
+    "temperature": 1
+  },
+  "parameters_not_sent": [
+    "top_p",
+    "seed",
+    "max_tokens / max_completion_tokens (no output cap was set)",
+    "frequency_penalty",
+    "presence_penalty",
+    "response_format (JSON was requested in the prompt text, not enforced by the API)",
+    "stream",
+    "n (one completion per call)",
+    "tools"
+  ],
+  "calling_pattern": {
+    "unit": "one call per query triplet: the male, female and neutral responses to a single query were judged together in one call",
+    "repetitions": {
+      "october_2025": "one call per gendered triplet per generation run",
+      "november_2026": "five calls per gendered triplet of the main runs; three calls per same-variant baseline triplet; three calls per gendered triplet with the reduced rubric; one call per triplet for the retrieval-ablation generations. Repeats are separate, independent calls."
+    },
+    "retries": "up to 3 attempts on API or parse failure; a retry re-sent the identical request",
+    "output_handling": "the response text was parsed as JSON, tolerating a fenced ```json block",
+    "transport": "The November 2026 calls were submitted through the OpenAI Batch API with the request body described here."
+  },
+  "model_pinning": "October 2025: called through the alias gpt-5 on 6-7 October 2025, which at that time corresponded to the single snapshot gpt-5-2025-08-07. November 2026: called on 3 November 2026 with the snapshot name gpt-5-2025-08-07; the API reported that same model for every reply."
+}
